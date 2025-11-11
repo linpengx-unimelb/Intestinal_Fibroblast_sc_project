@@ -1,0 +1,10 @@
+[2025-11-11 11:30:46] Cleared merge-conflict markers in 07_Parasite_Clustering.ipynb (lines ~2751-2802).
+- Retained HEAD block containing h5ad+JSON save cells.
+- Kept dotplot call with dot_max=1/dot_min=0 from HEAD.
+- Removed alternate branch sections and git markers.
+Removed content snapshots (for reference):
+- Alternate dotplot call:
+  ax = sc.pl.dotplot(adata_uninfected_subset, marker_genes_dict, groupby='identity',
+                    dendrogram=True, dot_max=0.5, dot_min=0.3, standard_scale='var')
+- Alternate branch right after marker_genes_dict block lacked the h5ad/JSON save cells (only continued to next plotted cell).
+
